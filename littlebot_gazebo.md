@@ -1,6 +1,6 @@
 # littlebot_gazebo
 
-O pacote littlebot_gazebo...
+No pacote littlebot_gazebo estão os arquivos responsáveis por lanar o modelo do robô e do mundo no gazebo.
 
 A estrutura de diretórios do pacote littlebot_gazebo é apresentada abaixo:
 
@@ -15,15 +15,13 @@ littlebot_gazebo/
 └── package.xml
 ```
 
-## littlebot.rviz
+## littlebot_world.launch
 
-Arquivo de configuração do ambiente Rviz
+arquivo
 
-## littebot_rviz.launch
+## gazebo.launch
 
-Com esse launch file você pode testar o modelo do littlebot direto no Rviz sem precisar rodar a simulação ou o robô físico,esta pode ser uma maneira prática de fazer um teste prévio do seu modelo.
-
-O launch carrega o robot_description no servidor de parâmetros do ROS, através do comando abaixo:
+Launch file responsável por iniciar a simulação detales do arquivo pode ser visto abaixo:
 
 ```xml
   <param name="robot_description"
