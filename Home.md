@@ -1,6 +1,6 @@
 # ![Littlebot](https://ap.imagensbrasil.org/images/2019/12/13/littlebottitulo.png) Wiki
 
-littleBOT é uma iniciativa open source para produzir uma plataforma de estudos de todas as disciplinas relacionadas ao desenvolvimento de robótica, em especial a robótica móvel. O lttleBOT foi pensado para ser montado com peças baratas, que fossem fáceis de encontrar no mercado e também de fácil integração. Por se tratar de peças comuns no mundo *maker*, interessados em montar um littleBOT podem já ter muito de seus componentes, podendo começar imediatamente a montegem do seu littleBOT. Na pequena lista abaixo podemos ter uma noção do valores (em média) para quem quiser adquirir as peças para montar o lttleBOT:
+littleBOT é uma iniciativa open source/open hardware para produzir uma plataforma de estudos de todas as disciplinas relacionadas ao desenvolvimento de robótica, em especial a robótica móvel. O lttleBOT foi pensado para ser montado com peças baratas, que fossem fáceis de encontrar no mercado e também de fácil integração. Por se tratar de peças comuns no mundo *maker*, interessados em montar um littleBOT podem já ter muito de seus componentes, podendo começar imediatamente a montegem do seu littleBOT. Na pequena lista abaixo podemos ter uma noção do valores (em média) para quem quiser adquirir as peças para montar o lttleBOT:
 
                     | Componete                         | valor    |
                     | --------------------------------- | -------- |
@@ -13,5 +13,5 @@ littleBOT é uma iniciativa open source para produzir uma plataforma de estudos 
                                                         | -------- |
                                                         |R$ 222,00 |
 
-![componentes](https://ap.imagensbrasil.org/images/2019/12/14/componentes.png)
+![componentes](https://ap.imagensbrasil.org/images/2019/12/14/componentes2.png)
 
