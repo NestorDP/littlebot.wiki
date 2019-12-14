@@ -1,4 +1,4 @@
-# Welcome to the ![Littlebot](https://ap.imagensbrasil.org/images/2019/12/13/littlebottitulo.png) wiki
+# ![Littlebot](https://ap.imagensbrasil.org/images/2019/12/13/littlebottitulo.png) Wiki
 
 littlebot é uma iniciativa open source para produzir uma plataforma de estudos de todas as disciplinas envolvidas no desenvolvimento.
 
