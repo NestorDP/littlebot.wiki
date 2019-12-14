@@ -6,12 +6,13 @@ littleBOT é uma iniciativa open source/open hardware para produzir uma platafor
                     | --------------------------------- | -------- |
                     | Chassi                            | R$ 60,00 |
                     | Kit de desenvolvimento ARM, TivaC | R$ 55,00 |
+                    | Ponte H L298N                     | R$ 20,00 |
                     | Ultrason HC-SR04                  | R$ 10,00 |
                     | Bluetooth HC-05                   | R$ 22,00 |
                     | Celulas de bateria Li-ion 18650   | R$ 25,00 |
                     | Componentes eletrônicos diversos  | R$ 50,00 |
                                                         | -------- |
-                                                        |R$ 222,00 |
+                                                        |R$ 242,00 |
 
 ![componentes](https://ap.imagensbrasil.org/images/2019/12/14/componentes2.png)
 
