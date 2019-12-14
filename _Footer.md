@@ -1,1 +1,1 @@
-![littlebot](https://ap.imagensbrasil.org/images/2019/12/13/Screenshot-from-2019-09-13-20-20-01.png)
+![littlebot](https://ap.imagensbrasil.org/images/2019/12/13/littlebotlogo.png)
