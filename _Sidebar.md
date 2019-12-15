@@ -1,4 +1,4 @@
-[**&#10094; EN**](HomeUS/Home)
+[**&#10094; EN**](HomeEN)
 
 # Menu
 
