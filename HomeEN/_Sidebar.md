@@ -2,8 +2,8 @@
 # Menu
 
 * [HOME](Home)
-* [INSTALATION](https://github.com/NestorDP/littlebot/wiki/Instalacao)
-* [PACKAGE](https://github.com/NestorDP/littlebot/wiki/pacotes)
+* [INSTALATION](https://github.com/NestorDP/littlebot/wiki/Instalation)
+* [PACKAGE](https://github.com/NestorDP/littlebot/wiki/package)
   * [littlebot](https://github.com/NestorDP/littlebot/wiki/littlebot)
   * [littlebot_control](https://github.com/NestorDP/littlebot/wiki/littlebot_control)
   * [littlebot_description](https://github.com/NestorDP/littlebot/wiki/littlebot_description)
