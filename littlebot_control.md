@@ -7,7 +7,8 @@ A estrutura de diretórios do pacote littlebot_control é apresentada abaixo:
 ```text
 littlebot_control/
 ├── config/
-|   └── littlebot_control.yaml
+|   ├── littlebot_control.yaml
+|   └── localization.yaml
 ├── launch/
 |   ├── littlebot_control.launch
 |   └── rviz.launch
@@ -17,21 +18,16 @@ littlebot_control/
 
 ## littlebot_control.yaml
 
-Arquivo de configuração para o mundo ultilizado na simulação do littlebot
+Arquivo de configuração dos controladores dos motores, nele são configurados os controladores das juntas (motores) e o controlador diferencial para movimentação do robô
+
+## localization.yaml
+
+Arquivo de configuração do pacote *robot_localization* utilizado para gerar odometria a partir da fusão dos encoders das rodas e da IMU
 
 ## littlebot_control.launch
 
-Launch file responsável por iniciar a simulação detales do arquivo pode ser visto abaixo:
-
-```xml
-  <arg name="paused"        default="false"/>
-  <arg name="use_sim_time"  default="true"/>
-  <arg name="gui"           default="true"/>
-  <arg name="headless"      default="false"/>
-  <arg name="debug"         default="false"/>
-  <arg name="model"         default="$(find littlebot_description)/urdf/littlebot.xacro"/>
-```
+Launch file responsável por carregar os controladores e o modelo do robô no ROS, além disto este launch também inicia o nó responsável pela fusão entre encoders e IMU:
 
 ## rviz.launch
 
-jfjfjjf
+Lauch que inicia o rviz com as configurações de exibição específicas para o littleBOT.
