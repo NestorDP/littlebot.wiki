@@ -1,7 +1,7 @@
 [**&#10094; PT-br**](Home)
 # Menu
 
-* [HOME](Home)
+* [HOME](HomeEN)
 * [INSTALATION](https://github.com/NestorDP/littlebot/wiki/Instalation)
 * [PACKAGE](https://github.com/NestorDP/littlebot/wiki/package)
   * [littlebot](https://github.com/NestorDP/littlebot/wiki/littlebot)
