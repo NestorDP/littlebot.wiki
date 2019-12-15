@@ -1,3 +1,4 @@
+[**&#10094; Back to Home**](Home)
 # Menu
 
 * [HOME](https://github.com/NestorDP/littlebot/wiki)
