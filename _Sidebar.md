@@ -1,7 +1,4 @@
-
-[PT-br](Home)           [US](HomeUS)
-
-[**&#10094; Back to Home**](Home)
+[**&#10094; US**](HomeUS)
 
 # Menu
 

@@ -1,3 +1,4 @@
+[**&#10094; US**](Home)
 # Menu
 
 * [HOME](https://github.com/NestorDP/littlebot/wiki)
