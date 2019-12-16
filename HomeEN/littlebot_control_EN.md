@@ -1,5 +1,7 @@
 # littlebot_control
 
+inglês
+
 No pacote littlebot_control estão os arquivos responsáveis por carregar o controlador diferencial  publicar a transforada TF para o ROS.
 
 A estrutura de diretórios do pacote littlebot_control é apresentada abaixo:

@@ -1,5 +1,7 @@
 # littlebot_description
 
+inglês
+
 O pacote littlebot_description é o local onde se encontra a descrição do modelo do robô que será representado de forma gráfica no gazebo e/ou Rviz e de forma lógica em toda estrutura do ROS, através da árvore de TF.
 
 A estrutura de diretórios do pacote littlebot_description é apresentada abaixo:

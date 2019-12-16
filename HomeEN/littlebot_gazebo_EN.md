@@ -1,5 +1,7 @@
 # littlebot_gazebo pt-BR
 
+inglês
+
 No pacote littlebot_gazebo estão os arquivos responsáveis por lanar o modelo do robô e do mundo no gazebo.
 
 A estrutura de diretórios do pacote littlebot_gazebo é apresentada abaixo:
