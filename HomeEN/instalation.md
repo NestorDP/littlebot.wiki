@@ -2,7 +2,11 @@
 
 ## Dependências
 
-### Prerequisitos
+```bash
+sudo apt install ros-$ROS_DISTRO-robot-localization ros-$ROS_DISTRO-move-base ros-$ROS_DISTRO-controller-manager ros-$ROS_DISTRO-diff-drive-controller
+```
+
+## Prerequisitos
 
 Para testar o Littlebot em seu sistema você precisa ter instalado o ROS ([melodic](http://wiki.ros.org/melodic/Installation) recomendado). Um erro pode acontecer ao tentar vizualizar o modelo no RVIZ caso isso ocorra pode ser necessário mudar uma variável de ambiente, como segue abaixo:
 
@@ -10,7 +14,7 @@ Para testar o Littlebot em seu sistema você precisa ter instalado o ROS ([melod
 export LC_NUMERIC="en_US.UTF-8"
 ```
 
-### Rodando a simulação
+## Rodando a simulação
 
 Para simular o Littlebot, o primeiro passo é criar um [workspace ROS](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 

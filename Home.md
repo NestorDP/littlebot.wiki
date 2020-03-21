@@ -15,4 +15,3 @@ littleBOT é uma iniciativa open source/open hardware para produzir uma platafor
                                                         |R$ 242,00 |
 
 ![componentes](https://ap.imagensbrasil.org/images/2019/12/14/componentes2.png)
-
