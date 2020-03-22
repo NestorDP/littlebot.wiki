@@ -1,4 +1,4 @@
-# littlebot_gazebo pt-BR
+# littlebot_gazebo
 
 No pacote littlebot_gazebo estão os arquivos responsáveis por lanar o modelo do robô e do mundo no gazebo.
 
