@@ -18,9 +18,18 @@ Em seguida, em outro terminal, rode o launch para lançar o _Rviz_ e o _rqt
 roslaunch littlebot_gazebo gazebo.launch
 ```
 
-Através do Rviz e do rqt podemos interagir com a simulção, permitindo vizualizar a resposta de sensores, movimentação do modelo no mapa...
+Através do Rviz e do rqt podemos interagir com a simulção, permitindo vizualizar a resposta de sensores, movimentação do modelo no mapa... A figura abaixo mostra a configuração básica do Rviz.
 
 ![rviz](https://ap.imagensbrasil.org/images/2020/03/22/rviz_littlebot.png)
+
+Na procima figura podemos ver os quatro plugins que estão configurados para "subir" junto com a chamada do rqt, que são:
+
+1. Node graph: Podemos visualizar como os nós se comunicam na rede interna do littlebot.
+2. Congtroler manager: Podemos ver se os controladores estão rodando.
+3. TF tree: Vemos todos os frame da árvore de TF do modelo do robô.
+4. Dynamic reconfigure: Nós perminte modificar valores dos parâmetros interativos.
+5. Mensage publisher: Podemos enviar valores para tóipicos específicos.
+
 
 ![rqt](https://ap.imagensbrasil.org/images/2020/03/22/rqt.png)
 
