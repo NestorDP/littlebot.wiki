@@ -18,13 +18,20 @@ littlebot_navigation/
 └── package.xml
 ```
 
-## littlebot_world.launch
+## costmap_common.yaml
 
-Arquivo de configuração para o mundo ultilizado na simulação do littlebot
+## costmap_global_ranger.yaml
 
-## navigation.launch
+## costmap_global_static.yaml
 
-Launch file responsável por iniciar a simulação detales do arquivo pode ser visto abaixo:
+## costmap_local.yam
+
+## planner.yaml
+
+
+## little_move_base.launch
+
+<!-- Launch file responsável por iniciar... abaixo:
 
 ```xml
   <arg name="paused"        default="false"/>
@@ -35,7 +42,7 @@ Launch file responsável por iniciar a simulação detales do arquivo pode ser v
   <arg name="model"         default="$(find littlebot_description)/urdf/littlebot.xacro"/>
 ```
 
-Nas primeras linhas do código são passados valores para argumentos que serão ultilizados pelos nós que serão iniciados. Os argumentos podem receber valores diferente no memento em que o launch é chamado pelo terminal, por exemplo:
+
 
 ```bash
 roslaunch littlebot_navigation navigation.launch paused:=true
@@ -56,4 +63,4 @@ No código acima o mundo é lançado à simulação.
 
 ``` xml
   <param name="robot_description" command="$(find xacro)/xacro $(arg model)"/>
-```
+``` -->
