@@ -8,7 +8,7 @@ Para a rodar a simulação no gazebo abra um terminal (_Ctrl+t_) e execute o com
 roslaunch littlebot_gazebo gazebo.launch
 ```
 
-Ao ser executado o comando abre o gazebo com a simulação do littlebote, como mostra a figura abaixo
+Ao ser executado o comando abre o gazebo com a simulação do littlebote, como mostra a figura abaixo, o littlebot é lançado na origem do mundo (coordenada 0, 0, 0).
 
 ![gazebo](https://ap.imagensbrasil.org/images/2020/03/22/gazebo_littlebot.png)
 
@@ -29,7 +29,6 @@ Na procima figura podemos ver os quatro plugins que estão configurados para "su
 3. TF tree: Vemos todos os frame da árvore de TF do modelo do robô.
 4. Dynamic reconfigure: Nós perminte modificar valores dos parâmetros interativos.
 5. Mensage publisher: Podemos enviar valores para tóipicos específicos.
-
 
 ![rqt](https://ap.imagensbrasil.org/images/2020/03/22/rqt.png)
 
