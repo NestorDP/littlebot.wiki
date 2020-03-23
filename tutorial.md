@@ -2,7 +2,7 @@
 
 ## Simulção gazebo
 
-Para a rodar a simulação no gazebo abra um terminal _Ctrl+t_ e execute o comando:
+Para a rodar a simulação no gazebo abra um terminal (_Ctrl+t_) e execute o comando:
 
 ```bash
 roslaunch littlebot_gazebo gazebo.launch
@@ -23,3 +23,5 @@ Através do Rviz e do rqt podemos interagir com a simulção, permitindo vizuali
 ![rviz](https://ap.imagensbrasil.org/images/2020/03/22/rviz_littlebot.png)
 
 ![rqt](https://ap.imagensbrasil.org/images/2020/03/22/rqt.png)
+
+## Navigation
