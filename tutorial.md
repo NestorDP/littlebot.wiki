@@ -30,6 +30,6 @@ Na procima figura podemos ver os quatro plugins que estão configurados para "su
 4. Dynamic reconfigure: Nós perminte modificar valores dos parâmetros interativos.
 5. Mensage publisher: Podemos enviar valores para tóipicos específicos.
 
-![rqt](https://ap.imagensbrasil.org/images/2020/03/22/rqt.png)
+![rqt](https://ap.imagensbrasil.org/images/2020/03/29/janelasRQT.png)
 
 ## Navigation
