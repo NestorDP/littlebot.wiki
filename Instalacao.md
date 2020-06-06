@@ -3,7 +3,7 @@
 ## Dependências
 
 ```bash
-sudo apt install ros-$ROS_DISTRO-robot-localization ros-$ROS_DISTRO-move-base ros-$ROS_DISTRO-controller-manager ros-$ROS_DISTRO-diff-drive-controller ros-$ROS_DISTRO-rqt-controller-manager ros-$ROS_DISTRO-range-sensor-layer ros-$ROS_DISTRO-people-msgs
+sudo apt install ros-$ROS_DISTRO-robot-localization ros-$ROS_DISTRO-move-base ros-$ROS_DISTRO-controller-manager ros-$ROS_DISTRO-diff-drive-controller ros-$ROS_DISTRO-rqt-controller-manager ros-$ROS_DISTRO-people-msgs ros-$ROS_DISTRO-dwa-local-planner
 ```
 
 ### Prerequisitos
