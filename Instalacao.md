@@ -1,6 +1,12 @@
 # Instalação
-
+Pacote [range_sensor_layer](https://github.com/DLu/navigation_layers) a partir do seu workspace insira os seguintes comandos 
 ## Dependências
+```bash
+cd src
+git clone https://github.com/DLu/navigation_layers.git
+cd ..
+catkin_make
+```
 
 ```bash
 sudo apt install ros-$ROS_DISTRO-robot-localization ros-$ROS_DISTRO-move-base ros-$ROS_DISTRO-controller-manager ros-$ROS_DISTRO-diff-drive-controller ros-$ROS_DISTRO-rqt-controller-manager ros-$ROS_DISTRO-people-msgs ros-$ROS_DISTRO-dwa-local-planner
