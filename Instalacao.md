@@ -1,6 +1,9 @@
 # Instalação
-Pacote [range_sensor_layer](https://github.com/DLu/navigation_layers) a partir do seu workspace insira os seguintes comandos 
+
 ## Dependências
+
+Pacote [range_sensor_layer](https://github.com/DLu/navigation_layers) a partir do seu workspace insira os seguintes comandos 
+
 ```bash
 cd src
 git clone https://github.com/DLu/navigation_layers.git
